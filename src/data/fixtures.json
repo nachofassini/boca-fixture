@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T18:00:11.334Z",
-  "hash": "3a5bd07bbbc6bb76275246ac08a2c2f0db581db1bdfd1adab49563c396741d2b",
+  "updatedAt": "2026-11-29T00:00:11.554Z",
+  "hash": "48d08023a6fc40237b40b2d5e11822bba5663d3949f04bf10bde4b24fa5be64f",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -66,6 +66,35 @@
       }
     },
     {
+      "id": "promiedos:ejacgif",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://api.promiedos.com.ar/images/team/igg/1",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Palmeiras",
+        "logo": "https://api.promiedos.com.ar/images/team/bccc/1",
+        "initials": "PAL"
+      },
+      "competition": "Recopa Sudamericana",
+      "label": "RECOPA SUDAMERICANA",
+      "dateART": "2027-02-17",
+      "day": "MIÉ 17/2",
+      "time": "14:00",
+      "kickoffUtc": "2027-02-17T17:00:00.000Z",
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": true,
+      "notes": [
+        "(según Promiedos; ESPN aún no lo publica)"
+      ],
+      "links": {
+        "espn": null,
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-palmeiras/ejacgif"
+      }
+    },
+    {
       "id": "401936498",
       "home": {
         "name": "Boca Juniors",
@@ -90,6 +119,35 @@
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401936498/tbd-away-boca-juniors",
         "promiedos": null
+      }
+    },
+    {
+      "id": "promiedos:ejacgig",
+      "home": {
+        "name": "Palmeiras",
+        "logo": "https://api.promiedos.com.ar/images/team/bccc/1",
+        "initials": "PAL"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://api.promiedos.com.ar/images/team/igg/1",
+        "initials": "BJ"
+      },
+      "competition": "Recopa Sudamericana",
+      "label": "RECOPA SUDAMERICANA",
+      "dateART": "2027-02-24",
+      "day": "MIÉ 24/2",
+      "time": "14:00",
+      "kickoffUtc": "2027-02-24T17:00:00.000Z",
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": true,
+      "notes": [
+        "(según Promiedos; ESPN aún no lo publica)"
+      ],
+      "links": {
+        "espn": null,
+        "promiedos": "https://www.promiedos.com.ar/game/palmeiras-vs-boca-juniors/ejacgig"
       }
     },
     {
