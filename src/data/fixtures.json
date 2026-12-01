@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T18:00:18.543Z",
-  "hash": "05ef77e8a5da59ae3e9d2549cb9e75e88d150d08724e9a7ec863b7f5c29d24d5",
+  "updatedAt": "2026-12-01T12:00:29.022Z",
+  "hash": "5225fb5a479bcd47dfe449f2d070d82a69a486f79a7be21dff9fd0556e82f484",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -56,7 +56,7 @@
       "day": "DOM 6/12",
       "time": "14:00",
       "kickoffUtc": "2026-12-06T17:00:00.000Z",
-      "venue": null,
+      "venue": "Gigante de Arroyito",
       "tv": null,
       "timeFromPromiedos": true,
       "notes": [],
