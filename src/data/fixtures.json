@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T12:00:29.022Z",
-  "hash": "5225fb5a479bcd47dfe449f2d070d82a69a486f79a7be21dff9fd0556e82f484",
+  "updatedAt": "2026-12-01T18:00:17.605Z",
+  "hash": "be90b630a9c3f7c08fe62be3256c1fefc3cd803bb8d206ad4140615eab6d8a32",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -54,8 +54,8 @@
       "label": "CLAUSURA - SEMI",
       "dateART": "2026-12-06",
       "day": "DOM 6/12",
-      "time": "14:00",
-      "kickoffUtc": "2026-12-06T17:00:00.000Z",
+      "time": "22:00",
+      "kickoffUtc": "2026-12-07T01:00:00.000Z",
       "venue": "Gigante de Arroyito",
       "tv": null,
       "timeFromPromiedos": true,
