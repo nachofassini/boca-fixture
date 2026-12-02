@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T18:00:17.605Z",
-  "hash": "be90b630a9c3f7c08fe62be3256c1fefc3cd803bb8d206ad4140615eab6d8a32",
+  "updatedAt": "2026-12-02T12:00:28.522Z",
+  "hash": "e40cbf3b5e21b7f84c602d00565fda84abf0b12b18ff87e24d89b0686d2ba80b",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -58,7 +58,7 @@
       "kickoffUtc": "2026-12-07T01:00:00.000Z",
       "venue": "Gigante de Arroyito",
       "tv": null,
-      "timeFromPromiedos": true,
+      "timeFromPromiedos": false,
       "notes": [],
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401937487/boca-juniors-rosario-central",
