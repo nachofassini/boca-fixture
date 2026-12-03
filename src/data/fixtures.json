@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T00:00:13.293Z",
-  "hash": "0acff0649dc219983e58eab94b200702607e305281152318c036491e31f852dd",
+  "updatedAt": "2026-12-03T12:00:23.342Z",
+  "hash": "dd584de0b9b593efb7e8fdfe4a7fb4e53bca2f6ec2f4bc6825e8bc883651bfa3",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -11,33 +11,6 @@
   },
   "page": "https://nachofassini.github.io/boca-fixture/",
   "matches": [
-    {
-      "id": "401932277",
-      "home": {
-        "name": "Boca Juniors",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-        "initials": "BJ"
-      },
-      "away": {
-        "name": "Platense",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
-        "initials": "PLA"
-      },
-      "competition": "Copa Argentina",
-      "label": "COPA ARGENTINA - FINAL",
-      "dateART": "2026-12-02",
-      "day": "MIÉ 2/12",
-      "time": "20:00",
-      "kickoffUtc": "2026-12-02T23:00:00.000Z",
-      "venue": "'Estadio Único Madre de Ciudades",
-      "tv": "TyC Sports",
-      "timeFromPromiedos": false,
-      "notes": [],
-      "links": {
-        "espn": "https://www.espn.com/soccer/match/_/gameId/401932277",
-        "promiedos": null
-      }
-    },
     {
       "id": "401937487",
       "home": {
@@ -57,7 +30,7 @@
       "time": "22:00",
       "kickoffUtc": "2026-12-07T01:00:00.000Z",
       "venue": "Gigante de Arroyito",
-      "tv": null,
+      "tv": "ESPN Premium, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol)",
       "timeFromPromiedos": false,
       "notes": [],
       "links": {
