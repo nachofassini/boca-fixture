@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T12:00:28.522Z",
-  "hash": "e40cbf3b5e21b7f84c602d00565fda84abf0b12b18ff87e24d89b0686d2ba80b",
+  "updatedAt": "2026-12-03T00:00:13.293Z",
+  "hash": "0acff0649dc219983e58eab94b200702607e305281152318c036491e31f852dd",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -30,12 +30,12 @@
       "time": "20:00",
       "kickoffUtc": "2026-12-02T23:00:00.000Z",
       "venue": "'Estadio Único Madre de Ciudades",
-      "tv": "TyC Sports, TyC Sports Play",
+      "tv": "TyC Sports",
       "timeFromPromiedos": false,
       "notes": [],
       "links": {
-        "espn": "https://www.espn.com/soccer/match/_/gameId/401932277/platense-boca-juniors",
-        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-platense/eijedca"
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401932277",
+        "promiedos": null
       }
     },
     {
