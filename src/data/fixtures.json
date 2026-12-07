@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T00:00:13.507Z",
-  "hash": "9fa213385485f1f2f8c7c6185003404c8346b399a9f2c6907d2970d327133961",
+  "updatedAt": "2026-12-07T12:00:26.196Z",
+  "hash": "3ca9fda44771811e89a664d3f32898a640dee47925f724713119051a19339494",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -11,33 +11,6 @@
   },
   "page": "https://nachofassini.github.io/boca-fixture/",
   "matches": [
-    {
-      "id": "401937487",
-      "home": {
-        "name": "Rosario Central",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-        "initials": "RC"
-      },
-      "away": {
-        "name": "Boca Juniors",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-        "initials": "BJ"
-      },
-      "competition": "Liga Profesional",
-      "label": "CLAUSURA - SEMI",
-      "dateART": "2026-12-06",
-      "day": "DOM 6/12",
-      "time": "22:00",
-      "kickoffUtc": "2026-12-07T01:00:00.000Z",
-      "venue": "Gigante de Arroyito",
-      "tv": "ESPN, ESPN Premium, Disney+ Estándar, TNT Sports Premium, HBO MAX (Suscripción Pack fútbol), Como TV, Sportdigital, Sportdigital",
-      "timeFromPromiedos": false,
-      "notes": [],
-      "links": {
-        "espn": "https://www.espn.com/soccer/match/_/gameId/401937487/boca-juniors-rosario-central",
-        "promiedos": "https://www.promiedos.com.ar/game/rosario-central-vs-boca-juniors/ejadcgb"
-      }
-    },
     {
       "id": "promiedos:ejacgif",
       "home": {
@@ -60,7 +33,8 @@
       "tv": null,
       "timeFromPromiedos": true,
       "notes": [
-        "(según Promiedos; ESPN aún no lo publica)"
+        "(según Promiedos; ESPN aún no lo publica)",
+        "Hora publicada por Promiedos sin verificar zona: 11:00."
       ],
       "links": {
         "espn": null,
@@ -116,7 +90,8 @@
       "tv": null,
       "timeFromPromiedos": true,
       "notes": [
-        "(según Promiedos; ESPN aún no lo publica)"
+        "(según Promiedos; ESPN aún no lo publica)",
+        "Hora publicada por Promiedos sin verificar zona: 11:00."
       ],
       "links": {
         "espn": null,
