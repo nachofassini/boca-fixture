@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T00:00:14.832Z",
-  "hash": "7a8909f23cec8a3647b38b782caded4d9b6c30ab0aa4bdc00bc541d6b8383096",
+  "updatedAt": "2026-12-22T18:00:25.514Z",
+  "hash": "5eed240729446c5138c8243fbc665e9d2713c7c5cbda7ade2bcfeb556f82b404",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -11,6 +11,36 @@
   },
   "page": "https://nachofassini.github.io/boca-fixture/",
   "matches": [
+    {
+      "id": "promiedos:ejcigfb",
+      "home": {
+        "name": "Estudiantes de La Plata",
+        "logo": "https://api.promiedos.com.ar/images/team/igh/1",
+        "initials": "EP"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://api.promiedos.com.ar/images/team/igg/1",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 1",
+      "dateART": "2027-01-23",
+      "day": "SÁB 23/1",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [
+        "(según Promiedos; ESPN aún no lo publica)",
+        "Hora publicada por Promiedos sin verificar zona: 14:00."
+      ],
+      "links": {
+        "espn": null,
+        "promiedos": "https://www.promiedos.com.ar/game/estudiantes-de-la-plata-vs-boca-juniors/ejcigfb"
+      }
+    },
     {
       "id": "promiedos:ejacgif",
       "home": {
