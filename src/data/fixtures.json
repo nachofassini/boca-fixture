@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T18:00:25.514Z",
-  "hash": "5eed240729446c5138c8243fbc665e9d2713c7c5cbda7ade2bcfeb556f82b404",
+  "updatedAt": "2026-12-23T00:00:41.877Z",
+  "hash": "98a647ee9a2fe2939d032462ecb703ac38c327d33f109ee821a5e9e3fe99c569",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -12,21 +12,48 @@
   "page": "https://nachofassini.github.io/boca-fixture/",
   "matches": [
     {
-      "id": "promiedos:ejcigfb",
+      "id": "401950245",
       "home": {
-        "name": "Estudiantes de La Plata",
-        "logo": "https://api.promiedos.com.ar/images/team/igh/1",
-        "initials": "EP"
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
       },
       "away": {
+        "name": "Sportivo Atenas",
+        "logo": null,
+        "initials": "SA"
+      },
+      "competition": "Copa Argentina",
+      "label": "COPA ARGENTINA - 32AVOS",
+      "dateART": "2027-01-20",
+      "day": "MIÉ 20/1",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401950245/sportivo-atenas-boca-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "promiedos:ejcjdhg",
+      "home": {
         "name": "Boca Juniors",
         "logo": "https://api.promiedos.com.ar/images/team/igg/1",
         "initials": "BJ"
       },
-      "competition": "Liga Profesional",
-      "label": "APERTURA - FECHA 1",
-      "dateART": "2027-01-23",
-      "day": "SÁB 23/1",
+      "away": {
+        "name": "Atenas Río Cuarto",
+        "logo": "https://api.promiedos.com.ar/images/team/hdggf/1",
+        "initials": "AR"
+      },
+      "competition": "Copa Argentina",
+      "label": "COPA ARGENTINA - 32AVOS DE FINAL",
+      "dateART": "2027-01-20",
+      "day": "MIÉ 20/1",
       "time": null,
       "kickoffUtc": null,
       "venue": null,
@@ -34,11 +61,119 @@
       "timeFromPromiedos": false,
       "notes": [
         "(según Promiedos; ESPN aún no lo publica)",
-        "Hora publicada por Promiedos sin verificar zona: 14:00."
+        "Hora publicada por Promiedos sin verificar zona: 11:00."
       ],
       "links": {
         "espn": null,
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-scyb-atenas/ejcjdhg"
+      }
+    },
+    {
+      "id": "401949773",
+      "home": {
+        "name": "Estudiantes de La Plata",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png",
+        "initials": "EP"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 1",
+      "dateART": "2027-01-24",
+      "day": "DOM 24/1",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949773/boca-juniors-estudiantes-de-la-plata",
         "promiedos": "https://www.promiedos.com.ar/game/estudiantes-de-la-plata-vs-boca-juniors/ejcigfb"
+      }
+    },
+    {
+      "id": "401949763",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Talleres (Córdoba)",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19.png",
+        "initials": "TAL"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 2",
+      "dateART": "2027-01-31",
+      "day": "DOM 31/1",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949763/talleres-cordoba-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-talleres-cordoba/ejciifg"
+      }
+    },
+    {
+      "id": "401949776",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "San Lorenzo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18.png",
+        "initials": "SL"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 3",
+      "dateART": "2027-02-07",
+      "day": "DOM 7/2",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949776/san-lorenzo-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-san-lorenzo/ejciiei"
+      }
+    },
+    {
+      "id": "401949807",
+      "home": {
+        "name": "Barracas Central",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10060.png",
+        "initials": "BC"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 4",
+      "dateART": "2027-02-14",
+      "day": "DOM 14/2",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949807/boca-juniors-barracas-central",
+        "promiedos": "https://www.promiedos.com.ar/game/barracas-central-vs-boca-juniors/ejciide"
       }
     },
     {
@@ -99,6 +234,33 @@
       }
     },
     {
+      "id": "401950029",
+      "home": {
+        "name": "Sarmiento (Junín)",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10158.png",
+        "initials": "SAR"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 5",
+      "dateART": "2027-02-21",
+      "day": "DOM 21/2",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401950029/boca-juniors-sarmiento-junin",
+        "promiedos": "https://www.promiedos.com.ar/game/sarmiento-junin-vs-boca-juniors/ejciiba"
+      }
+    },
+    {
       "id": "promiedos:ejacgig",
       "home": {
         "name": "Palmeiras",
@@ -153,6 +315,276 @@
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401936480/boca-juniors-palmeiras",
         "promiedos": null
+      }
+    },
+    {
+      "id": "401949855",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Atlético Tucumán",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9785.png",
+        "initials": "AT"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 6",
+      "dateART": "2027-02-28",
+      "day": "DOM 28/2",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949855/atletico-tucuman-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-atletico-tucuman/ejcihji"
+      }
+    },
+    {
+      "id": "401949829",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Newell's Old Boys",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/14.png",
+        "initials": "NO"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 7",
+      "dateART": "2027-03-07",
+      "day": "DOM 7/3",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949829/newells-old-boys-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-newell's-old-boys/ejcihig"
+      }
+    },
+    {
+      "id": "401949849",
+      "home": {
+        "name": "Lanús",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12.png",
+        "initials": "LAN"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 8",
+      "dateART": "2027-03-14",
+      "day": "DOM 14/3",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949849/boca-juniors-lanus",
+        "promiedos": "https://www.promiedos.com.ar/game/lanus-vs-boca-juniors/ejcihhg"
+      }
+    },
+    {
+      "id": "401949794",
+      "home": {
+        "name": "Instituto (Córdoba)",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2975.png",
+        "initials": "INS"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 9",
+      "dateART": "2027-03-21",
+      "day": "DOM 21/3",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949794/boca-juniors-instituto-cordoba",
+        "promiedos": "https://www.promiedos.com.ar/game/instituto-ac-cordoba-vs-boca-juniors/ejcihej"
+      }
+    },
+    {
+      "id": "401949803",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "River Plate",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+        "initials": "RP"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 10",
+      "dateART": "2027-04-04",
+      "day": "DOM 4/4",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949803/river-plate-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-river-plate/ejcihdc"
+      }
+    },
+    {
+      "id": "401950042",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Independiente",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
+        "initials": "IND"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 11",
+      "dateART": "2027-04-11",
+      "day": "DOM 11/4",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401950042/independiente-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-independiente/ejcihbi"
+      }
+    },
+    {
+      "id": "401949873",
+      "home": {
+        "name": "Platense",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
+        "initials": "PLA"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 12",
+      "dateART": "2027-04-18",
+      "day": "DOM 18/4",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949873/boca-juniors-platense",
+        "promiedos": "https://www.promiedos.com.ar/game/platense-vs-boca-juniors/ejcihaj"
+      }
+    },
+    {
+      "id": "401950085",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Vélez Sarsfield",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png",
+        "initials": "VS"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 13",
+      "dateART": "2027-04-25",
+      "day": "DOM 25/4",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401950085/velez-sarsfield-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-velez-sarsfield/ejcigja"
+      }
+    },
+    {
+      "id": "401950096",
+      "home": {
+        "name": "Independiente Rivadavia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png",
+        "initials": "IR"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 14",
+      "dateART": "2027-05-02",
+      "day": "DOM 2/5",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401950096/boca-juniors-independiente-rivadavia",
+        "promiedos": "https://www.promiedos.com.ar/game/independiente-rivadavia-vs-boca-juniors/ejcighi"
+      }
+    },
+    {
+      "id": "401949877",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Deportivo Madryn",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18260.png",
+        "initials": "DM"
+      },
+      "competition": "Liga Profesional",
+      "label": "APERTURA - FECHA 15",
+      "dateART": "2027-05-09",
+      "day": "DOM 9/5",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401949877/deportivo-madryn-boca-juniors",
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-dep.-madryn/ejcigfj"
       }
     }
   ]
