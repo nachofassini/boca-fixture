@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T00:00:23.659Z",
-  "hash": "776bb593a9b671852e47c4e805ab1b90be64f28f24569ebd6fed85850f1a6c2e",
+  "updatedAt": "2026-12-24T13:28:09.069Z",
+  "hash": "c0ba7e540031392139de17e2da6d94068befe4273d9084faf6ef5bc09482aef3",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -20,7 +20,7 @@
       },
       "away": {
         "name": "Sportivo Atenas",
-        "logo": null,
+        "logo": "https://api.promiedos.com.ar/images/team/hdggf/1",
         "initials": "SA"
       },
       "competition": "Copa Argentina",
@@ -35,36 +35,6 @@
       "notes": [],
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401950245/sportivo-atenas-boca-juniors",
-        "promiedos": null
-      }
-    },
-    {
-      "id": "promiedos:ejcjdhg",
-      "home": {
-        "name": "Boca Juniors",
-        "logo": "https://api.promiedos.com.ar/images/team/igg/1",
-        "initials": "BJ"
-      },
-      "away": {
-        "name": "Atenas Río Cuarto",
-        "logo": "https://api.promiedos.com.ar/images/team/hdggf/1",
-        "initials": "AR"
-      },
-      "competition": "Copa Argentina",
-      "label": "COPA ARGENTINA - 32AVOS DE FINAL",
-      "dateART": "2027-01-20",
-      "day": "MIÉ 20/1",
-      "time": null,
-      "kickoffUtc": null,
-      "venue": null,
-      "tv": null,
-      "timeFromPromiedos": false,
-      "notes": [
-        "(según Promiedos; ESPN aún no lo publica)",
-        "Hora publicada por Promiedos sin verificar zona: 11:00."
-      ],
-      "links": {
-        "espn": null,
         "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-scyb-atenas/ejcjdhg"
       }
     },
@@ -86,7 +56,7 @@
       "day": "DOM 24/1",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Jorge Luis Hirschi",
+      "venue": "Estadio Jorge Luis Hirschi",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -113,7 +83,7 @@
       "day": "DOM 31/1",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -140,7 +110,7 @@
       "day": "DOM 7/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -167,43 +137,13 @@
       "day": "DOM 14/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Claudio Fabián Tapia",
+      "venue": "Estadio Claudio Chiqui Tapia",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401949807/boca-juniors-barracas-central",
         "promiedos": "https://www.promiedos.com.ar/game/barracas-central-vs-boca-juniors/ejciide"
-      }
-    },
-    {
-      "id": "promiedos:ejacgif",
-      "home": {
-        "name": "Boca Juniors",
-        "logo": "https://api.promiedos.com.ar/images/team/igg/1",
-        "initials": "BJ"
-      },
-      "away": {
-        "name": "Palmeiras",
-        "logo": "https://api.promiedos.com.ar/images/team/bccc/1",
-        "initials": "PAL"
-      },
-      "competition": "Recopa Sudamericana",
-      "label": "RECOPA SUDAMERICANA",
-      "dateART": "2027-02-17",
-      "day": "MIÉ 17/2",
-      "time": "14:00",
-      "kickoffUtc": "2027-02-17T17:00:00.000Z",
-      "venue": "Estadio Alberto José Armando",
-      "tv": null,
-      "timeFromPromiedos": true,
-      "notes": [
-        "(según Promiedos; ESPN aún no lo publica)",
-        "Hora publicada por Promiedos sin verificar zona: 18:30."
-      ],
-      "links": {
-        "espn": null,
-        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-palmeiras/ejacgif"
       }
     },
     {
@@ -230,7 +170,7 @@
       "notes": [],
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401936498/palmeiras-boca-juniors",
-        "promiedos": null
+        "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-palmeiras/ejacgif"
       }
     },
     {
@@ -251,43 +191,13 @@
       "day": "DOM 21/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Eva Perón de Junín",
+      "venue": "Eva Perón",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401950029/boca-juniors-sarmiento-junin",
         "promiedos": "https://www.promiedos.com.ar/game/sarmiento-junin-vs-boca-juniors/ejciiba"
-      }
-    },
-    {
-      "id": "promiedos:ejacgig",
-      "home": {
-        "name": "Palmeiras",
-        "logo": "https://api.promiedos.com.ar/images/team/bccc/1",
-        "initials": "PAL"
-      },
-      "away": {
-        "name": "Boca Juniors",
-        "logo": "https://api.promiedos.com.ar/images/team/igg/1",
-        "initials": "BJ"
-      },
-      "competition": "Recopa Sudamericana",
-      "label": "RECOPA SUDAMERICANA",
-      "dateART": "2027-02-24",
-      "day": "MIÉ 24/2",
-      "time": "14:00",
-      "kickoffUtc": "2027-02-24T17:00:00.000Z",
-      "venue": "Nubank Parque",
-      "tv": null,
-      "timeFromPromiedos": true,
-      "notes": [
-        "(según Promiedos; ESPN aún no lo publica)",
-        "Hora publicada por Promiedos sin verificar zona: 18:30."
-      ],
-      "links": {
-        "espn": null,
-        "promiedos": "https://www.promiedos.com.ar/game/palmeiras-vs-boca-juniors/ejacgig"
       }
     },
     {
@@ -308,13 +218,13 @@
       "day": "MIÉ 24/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Nubank Parque",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401936480/boca-juniors-palmeiras",
-        "promiedos": null
+        "promiedos": "https://www.promiedos.com.ar/game/palmeiras-vs-boca-juniors/ejacgig"
       }
     },
     {
@@ -335,7 +245,7 @@
       "day": "DOM 28/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -362,7 +272,7 @@
       "day": "DOM 7/3",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -389,7 +299,7 @@
       "day": "DOM 14/3",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Ciudad de Lanús",
+      "venue": "Ciudad de Lanús",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -416,7 +326,7 @@
       "day": "DOM 21/3",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Monumental Presidente Peron",
+      "venue": "Monumental Presidente Perón",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -443,7 +353,7 @@
       "day": "DOM 4/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -470,7 +380,7 @@
       "day": "DOM 11/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -497,7 +407,7 @@
       "day": "DOM 18/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Ciudad de Vicente Lopez",
+      "venue": "Ciudad de Vicente López",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -524,7 +434,7 @@
       "day": "DOM 25/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -551,7 +461,7 @@
       "day": "DOM 2/5",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Bautista Gargantini",
+      "venue": "Bautista Gargantini",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -578,7 +488,7 @@
       "day": "DOM 9/5",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Alberto José Armando",
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -605,7 +515,7 @@
       "day": "DOM 4/7",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -632,7 +542,7 @@
       "day": "DOM 11/7",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "El Gigante de Alberdi",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -659,7 +569,7 @@
       "day": "DOM 18/7",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Estadio Tomás Adolfo Ducó",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -686,7 +596,7 @@
       "day": "DOM 25/7",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -713,7 +623,7 @@
       "day": "DOM 1/8",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -740,7 +650,7 @@
       "day": "DOM 15/8",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alfredo Terrera",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -767,7 +677,7 @@
       "day": "DOM 22/8",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Gigante de Arroyito",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -794,7 +704,7 @@
       "day": "DOM 29/8",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -821,7 +731,7 @@
       "day": "DOM 5/9",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "15 de Abril",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -848,7 +758,7 @@
       "day": "DOM 12/9",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Estadio Más Monumental",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -875,7 +785,7 @@
       "day": "DOM 19/9",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -902,7 +812,7 @@
       "day": "DOM 10/10",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Diego Armando Maradona",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -929,7 +839,7 @@
       "day": "DOM 17/10",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -956,7 +866,7 @@
       "day": "DOM 31/10",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Estadio Víctor Antonio Legrotaglie",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -983,7 +893,7 @@
       "day": "DOM 7/11",
       "time": null,
       "kickoffUtc": null,
-      "venue": null,
+      "venue": "Alberto José Armando (La Bombonera)",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
