@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T12:00:55.097Z",
-  "hash": "fbca239ed5c139fa769aa40d0921b91c40a87ba76a3704b7e2d702ecaa3f4407",
+  "updatedAt": "2026-12-24T00:00:23.659Z",
+  "hash": "776bb593a9b671852e47c4e805ab1b90be64f28f24569ebd6fed85850f1a6c2e",
   "timezone": "America/Argentina/Buenos_Aires",
   "calendar": {
     "id": "be76e8b7bd41504b4c9e8adb7137d01c7b66c0b5e6a2336e08b54f37e5fc2bd6@group.calendar.google.com",
@@ -86,7 +86,7 @@
       "day": "DOM 24/1",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Jorge Luis Hirschi",
+      "venue": "Jorge Luis Hirschi",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -113,7 +113,7 @@
       "day": "DOM 31/1",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -140,7 +140,7 @@
       "day": "DOM 7/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -167,7 +167,7 @@
       "day": "DOM 14/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Estadio Claudio Chiqui Tapia",
+      "venue": "Estadio Claudio Fabián Tapia",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -251,7 +251,7 @@
       "day": "DOM 21/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Eva Perón",
+      "venue": "Estadio Eva Perón de Junín",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -335,7 +335,7 @@
       "day": "DOM 28/2",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -362,7 +362,7 @@
       "day": "DOM 7/3",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -389,7 +389,7 @@
       "day": "DOM 14/3",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Ciudad de Lanús",
+      "venue": "Estadio Ciudad de Lanús",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -416,7 +416,7 @@
       "day": "DOM 21/3",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Monumental Presidente Perón",
+      "venue": "Estadio Monumental Presidente Peron",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -443,7 +443,7 @@
       "day": "DOM 4/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -470,7 +470,7 @@
       "day": "DOM 11/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -497,7 +497,7 @@
       "day": "DOM 18/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Ciudad de Vicente López",
+      "venue": "Estadio Ciudad de Vicente Lopez",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -524,7 +524,7 @@
       "day": "DOM 25/4",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -551,7 +551,7 @@
       "day": "DOM 2/5",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Bautista Gargantini",
+      "venue": "Estadio Bautista Gargantini",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
@@ -578,13 +578,418 @@
       "day": "DOM 9/5",
       "time": null,
       "kickoffUtc": null,
-      "venue": "Alberto José Armando (La Bombonera)",
+      "venue": "Estadio Alberto José Armando",
       "tv": null,
       "timeFromPromiedos": false,
       "notes": [],
       "links": {
         "espn": "https://www.espn.com/soccer/match/_/gameId/401949877/deportivo-madryn-boca-juniors",
         "promiedos": "https://www.promiedos.com.ar/game/boca-juniors-vs-dep.-madryn/ejcigfj"
+      }
+    },
+    {
+      "id": "401951182",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Gimnasia La Plata",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9.png",
+        "initials": "GP"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-07-04",
+      "day": "DOM 4/7",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951182/gimnasia-la-plata-boca-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951166",
+      "home": {
+        "name": "Belgrano (Córdoba)",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4.png",
+        "initials": "BEL"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-07-11",
+      "day": "DOM 11/7",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951166/boca-juniors-belgrano-cordoba",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951158",
+      "home": {
+        "name": "Huracán",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10.png",
+        "initials": "HUR"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-07-18",
+      "day": "DOM 18/7",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951158/boca-juniors-huracan",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951144",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Deportivo Riestra",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17702.png",
+        "initials": "DR"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-07-25",
+      "day": "DOM 25/7",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951144/deportivo-riestra-boca-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951120",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Defensa y Justicia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8950.png",
+        "initials": "DJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-08-01",
+      "day": "DOM 1/8",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951120/defensa-y-justicia-boca-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951108",
+      "home": {
+        "name": "Central Córdoba (Santiago del Estero)",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11989.png",
+        "initials": "CC"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-08-15",
+      "day": "DOM 15/8",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951108/boca-juniors-central-cordoba-santiago-del-estero",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951096",
+      "home": {
+        "name": "Rosario Central",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+        "initials": "RC"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-08-22",
+      "day": "DOM 22/8",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951096/boca-juniors-rosario-central",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951086",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Banfield",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/235.png",
+        "initials": "BAN"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-08-29",
+      "day": "DOM 29/8",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951086/banfield-boca-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951058",
+      "home": {
+        "name": "Unión (Santa Fe)",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20.png",
+        "initials": "UNI"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-09-05",
+      "day": "DOM 5/9",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951058/boca-juniors-union-santa-fe",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951042",
+      "home": {
+        "name": "River Plate",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+        "initials": "RP"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-09-12",
+      "day": "DOM 12/9",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951042/boca-juniors-river-plate",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951035",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Racing Club",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15.png",
+        "initials": "RAC"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-09-19",
+      "day": "DOM 19/9",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951035/racing-club-boca-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951026",
+      "home": {
+        "name": "Argentinos Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3.png",
+        "initials": "AJ"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-10-10",
+      "day": "DOM 10/10",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951026/boca-juniors-argentinos-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401951006",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Tigre",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7767.png",
+        "initials": "TIG"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-10-17",
+      "day": "DOM 17/10",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401951006/tigre-boca-juniors",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401950995",
+      "home": {
+        "name": "Gimnasia (Mendoza)",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11972.png",
+        "initials": "GIM"
+      },
+      "away": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-10-31",
+      "day": "DOM 31/10",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401950995/boca-juniors-gimnasia-mendoza",
+        "promiedos": null
+      }
+    },
+    {
+      "id": "401950977",
+      "home": {
+        "name": "Boca Juniors",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+        "initials": "BJ"
+      },
+      "away": {
+        "name": "Godoy Cruz Antonio Tomba",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6756.png",
+        "initials": "GC"
+      },
+      "competition": "Liga Profesional",
+      "label": "CLAUSURA",
+      "dateART": "2027-11-07",
+      "day": "DOM 7/11",
+      "time": null,
+      "kickoffUtc": null,
+      "venue": null,
+      "tv": null,
+      "timeFromPromiedos": false,
+      "notes": [],
+      "links": {
+        "espn": "https://www.espn.com/soccer/match/_/gameId/401950977/godoy-cruz-antonio-tomba-boca-juniors",
+        "promiedos": null
       }
     }
   ]
